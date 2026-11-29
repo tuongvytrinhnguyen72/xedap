@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mô phỏng Dynamo Xe Đạp 3D — KHTN 9",
+  "description": "Mô phỏng Vật lí 3D tương tác minh họa Hình 11.10 SGK KHTN 9: Dynamo ở xe đạp và cách tạo ra dòng điện cảm ứng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
